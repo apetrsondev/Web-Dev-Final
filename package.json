@@ -4,10 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
     "dev": "node --watch app.js",
+    "db:init": "node db/init.js",
     "client:install": "npm install --prefix client",
-    "client:dev": "npm run dev --prefix client"
+    "client:dev": "npm run dev --prefix client",
+    "build": "npm install --prefix client --include=dev && npm run build --prefix client"
   },
   "repository": {
     "type": "git",
