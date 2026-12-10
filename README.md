@@ -1,4 +1,30 @@
-# Web-Dev-Final
+# MovieTrak
+
+## Setup
+
+this builds the project and installs all npm modules
+``` bash 
+npm install && npm run build 
+```
+to run:
+
+``` bash
+npm start
+```
+or 
+``` bash
+npm run dev
+```
+and in another terminal
+``` bash
+npm run client:dev
+```
+
+# Render URL
+
+https://web-dev-final-1.onrender.com/my-movies
+
+# Reflection
 
 For my project I decided to use Vite as my frontend, and i made a simple api using express. 
 
@@ -27,3 +53,4 @@ I see that its not very easy to do everything on your own, and I think it would 
 ## Future Work
 
 I could add a recommended section, a system that reminds people when a movie they have on their plan to watch releases, and I would probably fix the bug where it sends you to the my movie page when u reload at any other page. 
+
